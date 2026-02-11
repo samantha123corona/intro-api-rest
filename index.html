@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD Dispositivos IoT</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">📡 Gestión de Dispositivos IoT</h2>
+
+  <!-- FORMULARIO -->
+  <div class="card shadow p-4 mb-4">
+    <h5 class="mb-3">Registrar / Editar dispositivo</h5>
+
+    <input type="hidden" id="id">
+
+    <div class="row g-3">
+      <div class="col-md-4">
+        <input type="text" id="direccionTexto" class="form-control" placeholder="Dirección">
+      </div>
+      <div class="col-md-2">
+        <input type="number" id="direccionCode" class="form-control" placeholder="Código">
+      </div>
+      <div class="col-md-3">
+        <input type="text" id="deviceName" class="form-control" placeholder="Nombre del dispositivo">
+      </div>
+      <div class="col-md-3">
+        <input type="text" id="ipClient" class="form-control" placeholder="IP del cliente">
+      </div>
+    </div>
+
+    <button class="btn btn-primary mt-3" onclick="guardar()">💾 Guardar</button>
+  </div>
+
+  <!-- TABLA -->
+  <div class="card shadow p-4">
+    <h5 class="mb-3">Lista de dispositivos</h5>
+
+    <table class="table table-striped table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Dirección</th>
+          <th>Código</th>
+          <th>Dispositivo</th>
+          <th>IP</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- JS propio -->
+<script src="js/app.js"></script>
+</body>
+</html>
